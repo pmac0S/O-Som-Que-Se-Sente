@@ -243,6 +243,23 @@ e da superfície vibratória.
 
 ---
 
+## 💻 Código-fonte e firmware
+
+O firmware da Bancada Rítmica foi desenvolvido em C/C++
+para a plataforma Arduino, utilizando processamento de
+frequências sonoras e modulação por largura de pulso (PWM).
+
+O sistema utiliza o MSGEQ7 para analisar sete bandas de
+frequência sonora, convertendo graves, médios e agudos
+em diferentes intensidades de vibração.
+
+- [Código-fonte original do Arduino](src/bancada_ritmica/bancada_ritmica.ino)
+- [Documentação técnica do firmware](src/README.md)
+
+A documentação apresenta as bibliotecas utilizadas,
+o mapeamento dos pinos, a lógica de processamento,
+a distribuição dos motores e as instruções de instalação.
+
 ## 🧊 Modelo 3D Interativo
 
 A Bancada Rítmica possui uma representação tridimensional
@@ -265,7 +282,9 @@ externa e interna.
 - Programação para sistemas embarcados
 - Prototipagem física
 - Modelagem 3D
-- Three.js (reconstrução tridimensional)
+- Three.js
+- HTML5, CSS3 e JavaScript
+- ChatGPT (auxílio na reconstrução tridimensional)
 
 ## Circuito eletrônico
 
