@@ -25,15 +25,19 @@ CESAR School — 2026.2
 
 ## Sumário
 
+## Sumário
+
 - [Sobre o projeto](#sobre-o-projeto)
 - [Problemática](#problemática)
 - [Objetivos](#objetivos)
 - [Funcionamento](#funcionamento)
 - [Materiais e componentes](#materiais-e-componentes)
 - [Construção do protótipo](#construção-do-protótipo)
+- [Registros audiovisuais](#registros-audiovisuais)
+- [Código-fonte e firmware](#-código-fonte-e-firmware)
+- [Modelo 3D interativo](#-modelo-3d-interativo)
 - [Tecnologias utilizadas](#tecnologias-utilizadas)
 - [Circuito eletrônico](#circuito-eletrônico)
-- [Código-fonte](#código-fonte)
 - [Estrutura do repositório](#estrutura-do-repositório)
 - [Resultados](#resultados)
 - [Documentação](#documentação)
@@ -106,6 +110,7 @@ O Arduino Uno integra o sistema de controle eletrônico do protótipo.
 | Componente | Quantidade | Função |
 |---|---:|---|
 | Arduino Uno | 1 | Controle eletrônico |
+| MSGEQ7 | 1 | Análise de sete bandas de frequência sonora |
 | Placa HW-095 (Ponte H) | 3 | Acionamento dos motores |
 | Motores vibratórios de Xbox | 5 | Produção de vibrações |
 | Fita LED | 1 | Estímulos luminosos |
