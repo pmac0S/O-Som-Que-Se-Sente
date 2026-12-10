@@ -243,6 +243,20 @@ e da superfície vibratória.
 
 ---
 
+## 🧊 Modelo 3D Interativo
+
+A Bancada Rítmica possui uma representação tridimensional
+interativa, desenvolvida com HTML, CSS, JavaScript e Three.js,
+com auxílio do ChatGPT.
+
+O modelo foi reconstruído a partir das fotografias e dimensões
+reais do protótipo físico, permitindo explorar sua estrutura
+externa e interna.
+
+[🔗 Acessar modelo 3D interativo](https://pmac0s.github.io/O-Som-Que-Se-Sente/models/)
+
+> A representação possui finalidade ilustrativa e não substitui
+> um desenho técnico de fabricação.
 
 ## Tecnologias utilizadas
 
