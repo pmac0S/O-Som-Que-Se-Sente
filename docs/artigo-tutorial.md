@@ -694,11 +694,25 @@ avaliações e aprimoramentos.
 
 ## 21. Equipe
 
-Projeto desenvolvido por estudantes da CESAR School
-na disciplina de Projetos 1.
+O Som que se Sente é um projeto interdisciplinar
+desenvolvido por estudantes dos cursos de Ciência
+da Computação e Design da CESAR School.
 
-A identificação completa dos integrantes e professores
-será acrescentada posteriormente.
+- **Instituição:** CESAR School
+- **Cursos:** Ciência da Computação e Design
+- **Disciplina:** Projetos 1
+- **Semestre:** 2026.2
+
+### 21.1. Integrantes
+
+- Achilles Santos Rodriguez
+- Bruno Henrique Leite Braga
+- Gabriel Dias Pinto de Souza
+- Júlia Gonçalves Gomes
+- Luciano Gabriel de Oliveira Sales
+- Nina Cavalcante de Albuquerque Oliveira
+- Pedro Miguel de Ataide Costa
+- Sofia Moraes Bento
 
 ---
 
