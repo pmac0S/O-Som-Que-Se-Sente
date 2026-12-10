@@ -265,7 +265,7 @@ externa e interna.
 - Programação para sistemas embarcados
 - Prototipagem física
 - Modelagem 3D
-- Onshape
+- Three.js (reconstrução tridimensional)
 
 ## Circuito eletrônico
 
