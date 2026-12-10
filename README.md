@@ -341,14 +341,25 @@ Os resultados detalhados dos testes e os registros de demonstração serão inco
 
 ## Equipe
 
-Projeto desenvolvido por estudantes da CESAR School.
+Projeto interdisciplinar desenvolvido por estudantes
+dos cursos de Ciência da Computação e Design da
+CESAR School.
 
-Disciplina: Projetos 1
-Período: 2026.2
+- **Instituição:** CESAR School
+- **Cursos:** Ciência da Computação e Design
+- **Disciplina:** Projetos 1
+- **Semestre:** 2026.2
 
-A relação completa dos integrantes será adicionada posteriormente.
+### Integrantes
 
----
+- Achilles Santos Rodriguez
+- Bruno Henrique Leite Braga
+- Gabriel Dias Pinto de Souza
+- Júlia Gonçalves Gomes
+- Luciano Gabriel de Oliveira Sales
+- Nina Cavalcante de Albuquerque Oliveira
+- Pedro Miguel de Ataide Costa
+- Sofia Moraes Bento
 
 <div align="center">
 
