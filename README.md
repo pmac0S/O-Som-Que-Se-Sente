@@ -290,7 +290,9 @@ externa e interna.
 
 O sistema eletrônico utiliza o Arduino Uno, a placa HW-095, motores vibratórios, iluminação LED e componentes de reprodução de áudio.
 
-O esquemático eletrônico e o diagrama de montagem serão adicionados após o levantamento das conexões físicas do protótipo.
+O circuito eletrônico está documentado por meio de um
+diagrama funcional, elaborado com base no código-fonte
+e nos registros de desenvolvimento do protótipo.
 
 ### Documentação do hardware
 
@@ -306,9 +308,6 @@ O diagrama funcional representa o processamento
 do áudio e o acionamento dos motores vibratórios,
 sem substituir um esquemático elétrico de montagem.
 
-## Código-fonte
-
-O código-fonte utilizado no Arduino será disponibilizado na pasta `src/` após o recebimento e a revisão dos arquivos finais.
 
 ## Estrutura do repositório
 
