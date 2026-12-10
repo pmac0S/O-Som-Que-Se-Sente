@@ -17,7 +17,7 @@
 ![Status](https://img.shields.io/badge/Protótipo-Funcional-2EA44F?style=for-the-badge)
 
 Projeto desenvolvido na disciplina de Projetos 1
-CESAR School — 2026.1
+CESAR School — 2026.2
 
 </div>
 
@@ -344,7 +344,7 @@ Os resultados detalhados dos testes e os registros de demonstração serão inco
 Projeto desenvolvido por estudantes da CESAR School.
 
 Disciplina: Projetos 1
-Período: 2026.1
+Período: 2026.2
 
 A relação completa dos integrantes será adicionada posteriormente.
 
