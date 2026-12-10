@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="images/logo.svg" alt="O Som que se Sente" width="280">
+
 # O SOM QUE SE SENTE
 
 ### Bancada Rítmica
