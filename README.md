@@ -292,6 +292,20 @@ O sistema eletrônico utiliza o Arduino Uno, a placa HW-095, motores vibratório
 
 O esquemático eletrônico e o diagrama de montagem serão adicionados após o levantamento das conexões físicas do protótipo.
 
+### Documentação do hardware
+
+A documentação técnica apresenta os componentes
+eletrônicos e estruturais, as dimensões do protótipo
+e a arquitetura funcional da Bancada Rítmica.
+
+- [Documentação do hardware](hardware/README.md)
+- [Lista de componentes e materiais](hardware/componentes.md)
+- [Diagrama funcional do circuito](hardware/diagrama-funcional.md)
+
+O diagrama funcional representa o processamento
+do áudio e o acionamento dos motores vibratórios,
+sem substituir um esquemático elétrico de montagem.
+
 ## Código-fonte
 
 O código-fonte utilizado no Arduino será disponibilizado na pasta `src/` após o recebimento e a revisão dos arquivos finais.
