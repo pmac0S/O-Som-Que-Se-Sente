@@ -108,7 +108,7 @@ O Arduino Uno integra o sistema de controle eletrônico do protótipo.
 | Arduino Uno | 1 | Controle eletrônico |
 | Placa HW-095 (Ponte H) | 3 | Acionamento dos motores |
 | Motores vibratórios de Xbox | 5 | Produção de vibrações |
-| Fita LED | A confirmar | Estímulos luminosos |
+| Fita LED | 1 | Estímulos luminosos |
 | Protoboard | A confirmar | Montagem do circuito |
 | Jumpers | A confirmar | Conexões elétricas |
 
@@ -116,7 +116,7 @@ O Arduino Uno integra o sistema de controle eletrônico do protótipo.
 
 | Componente | Função |
 |---|---|
-| Módulo MP3 YX5300 | Reprodução de áudio |
+| Serial MP3 Player | Reprodução de áudio |
 | Cartão microSD | Armazenamento das músicas |
 | Amplificador | Amplificação do sinal sonoro |
 | Caixa de som | Reprodução sonora |
