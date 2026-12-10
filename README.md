@@ -1,2 +1,194 @@
-# O-Som-Que-Se-Sente
-Bancada Rítmica — Projeto de acessibilidade musical por meio de estímulos táteis, visuais e sonoros, desenvolvido na disciplina de Projetos 1 da CESAR School.
+
+<div align="center">
+
+# O SOM QUE SE SENTE
+
+### Bancada Rítmica
+
+**Tecnologia, música e acessibilidade.**
+
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Hardware](https://img.shields.io/badge/Hardware-E67E22?style=for-the-badge)
+![Acessibilidade](https://img.shields.io/badge/Acessibilidade-7356BF?style=for-the-badge)
+![CESAR School](https://img.shields.io/badge/CESAR%20School-FF6600?style=for-the-badge)
+![Status](https://img.shields.io/badge/Protótipo-Funcional-2EA44F?style=for-the-badge)
+
+Projeto desenvolvido na disciplina de Projetos 1
+CESAR School — 2026.1
+
+</div>
+
+---
+
+## Sumário
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [Problemática](#problemática)
+- [Objetivos](#objetivos)
+- [Funcionamento](#funcionamento)
+- [Materiais e componentes](#materiais-e-componentes)
+- [Construção do protótipo](#construção-do-protótipo)
+- [Tecnologias utilizadas](#tecnologias-utilizadas)
+- [Circuito eletrônico](#circuito-eletrônico)
+- [Código-fonte](#código-fonte)
+- [Estrutura do repositório](#estrutura-do-repositório)
+- [Resultados](#resultados)
+- [Documentação](#documentação)
+- [Equipe](#equipe)
+
+---
+
+## Sobre o projeto
+
+O **Som que se Sente** é um projeto acadêmico desenvolvido na disciplina de Projetos 1 da CESAR School.
+
+O projeto consiste na construção de uma Bancada Rítmica, um dispositivo multissensorial que busca proporcionar uma experiência musical por meio de estímulos táteis, visuais e sonoros.
+
+A bancada utiliza motores vibratórios, iluminação LED e componentes eletrônicos controlados por um Arduino Uno, integrando conceitos de tecnologia, acessibilidade, design, programação e eletrônica.
+
+## Problemática
+
+A música é tradicionalmente associada à percepção auditiva. Entretanto, essa abordagem pode limitar a experiência musical de pessoas surdas ou com deficiência auditiva.
+
+O projeto explora formas alternativas de percepção musical, utilizando vibrações mecânicas e estímulos luminosos como recursos complementares à experiência sonora.
+
+## Objetivos
+
+- Explorar diferentes formas de percepção musical.
+- Desenvolver uma experiência multissensorial.
+- Promover a acessibilidade por meio da tecnologia.
+- Integrar estímulos táteis, visuais e sonoros.
+- Aplicar conhecimentos de programação, eletrônica e prototipagem.
+- Construir um protótipo físico funcional.
+
+## Funcionamento
+
+A Bancada Rítmica combina três modalidades de estímulos:
+
+| Modalidade | Recurso |
+|---|---|
+| Tátil | Cinco motores vibratórios de Xbox |
+| Visual | Fita LED |
+| Sonora | Sistema de reprodução de áudio |
+
+O usuário posiciona o braço sobre o suporte revestido em EVA, permitindo o contato com as vibrações produzidas pelos motores.
+
+A iluminação LED complementa a experiência musical por meio de estímulos visuais.
+
+O Arduino Uno integra o sistema de controle eletrônico do protótipo.
+
+## Materiais e componentes
+
+### Estrutura física
+
+| Material | Função |
+|---|---|
+| MDF | Estrutura física da bancada |
+| EVA | Revestimento do suporte de braço |
+
+### Componentes eletrônicos
+
+| Componente | Quantidade | Função |
+|---|---:|---|
+| Arduino Uno | 1 | Controle eletrônico |
+| Placa HW-095 (Ponte H) | A confirmar | Acionamento dos motores |
+| Motores vibratórios de Xbox | 5 | Produção de vibrações |
+| Fita LED | A confirmar | Estímulos luminosos |
+| Protoboard | A confirmar | Montagem do circuito |
+| Jumpers | A confirmar | Conexões elétricas |
+
+### Sistema de áudio
+
+| Componente | Função |
+|---|---|
+| Módulo MP3 YX5300 | Reprodução de áudio |
+| Cartão microSD | Armazenamento das músicas |
+| Amplificador | Amplificação do sinal sonoro |
+| Caixa de som | Reprodução sonora |
+| Alto-falante | Conversão do sinal elétrico em som |
+
+### Alimentação elétrica
+
+| Componente | Função |
+|---|---|
+| Power bank | Alimentação portátil |
+| Suporte para bateria de 9 V | Conexão da bateria ao circuito |
+
+## Construção do protótipo
+
+A estrutura da Bancada Rítmica foi construída em MDF, utilizando EVA no suporte de braço para proporcionar maior conforto durante a utilização.
+
+O sistema eletrônico incorpora cinco motores vibratórios reaproveitados de controles de Xbox, responsáveis pela produção dos estímulos táteis.
+
+Uma fita LED foi incorporada ao projeto para complementar a experiência musical e contribuir com a composição visual do protótipo.
+
+Os registros fotográficos e os detalhes das etapas de montagem serão disponibilizados neste repositório.
+
+## Tecnologias utilizadas
+
+- Arduino Uno
+- Eletrônica
+- Programação para sistemas embarcados
+- Prototipagem física
+- Modelagem 3D
+- Onshape
+
+## Circuito eletrônico
+
+O sistema eletrônico utiliza o Arduino Uno, a placa HW-095, motores vibratórios, iluminação LED e componentes de reprodução de áudio.
+
+O esquemático eletrônico e o diagrama de montagem serão adicionados após o levantamento das conexões físicas do protótipo.
+
+## Código-fonte
+
+O código-fonte utilizado no Arduino será disponibilizado na pasta `src/` após o recebimento e a revisão dos arquivos finais.
+
+## Estrutura do repositório
+
+```text
+O-Som-Que-Se-Sente/
+│
+├── docs/          # Documentação e artigo tutorial
+├── hardware/      # Circuitos e esquemáticos
+├── images/        # Fotografias e identidade visual
+├── models/        # Modelagem 3D
+├── src/           # Código-fonte do Arduino
+├── videos/        # Demonstrações
+└── README.md      # Documentação principal
+```
+
+## Resultados
+
+A versão final do protótipo encontra-se funcional, integrando os recursos táteis, visuais e sonoros previstos no projeto.
+
+A Bancada Rítmica representa uma aplicação prática de conhecimentos de programação, eletrônica, design e acessibilidade.
+
+Os resultados detalhados dos testes e os registros de demonstração serão incorporados à documentação.
+
+## Documentação
+
+- Site oficial do projeto — link a adicionar.
+- Artigo tutorial — em elaboração.
+- Esquemático eletrônico — em elaboração.
+- Código-fonte — aguardando disponibilização.
+- Vídeo demonstrativo — link a adicionar.
+
+## Equipe
+
+Projeto desenvolvido por estudantes da CESAR School.
+
+Disciplina: Projetos 1
+Período: 2026.1
+
+A relação completa dos integrantes será adicionada posteriormente.
+
+---
+
+<div align="center">
+
+**O SOM QUE SE SENTE**
+
+Bancada Rítmica | CESAR School | 2026
+
+</div>
