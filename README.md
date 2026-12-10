@@ -137,7 +137,7 @@ O sistema eletrônico incorpora cinco motores vibratórios reaproveitados de con
 
 Uma fita LED foi incorporada ao projeto para complementar a experiência musical e contribuir com a composição visual do protótipo.
 
-Os registros fotográficos e os detalhes das etapas de montagem serão disponibilizados neste repositório.
+Os registros fotográficos e os detalhes das etapas de montagem estão disponíveis neste repositório.
 ### Dimensões da estrutura
 
 A estrutura da Bancada Rítmica foi construída em MDF, com uma superfície superior inclinada e um suporte de braço revestido em EVA.
@@ -315,7 +315,7 @@ sem substituir um esquemático elétrico de montagem.
 O-Som-Que-Se-Sente/
 │
 ├── docs/          # Documentação e artigo tutorial
-├── hardware/      # Circuitos e esquemáticos
+├── hardware/      # Documentação técnica do hardware
 ├── images/        # Fotografias e identidade visual
 ├── models/        # Modelagem 3D
 ├── src/           # Código-fonte do Arduino
@@ -329,15 +329,15 @@ A versão final do protótipo encontra-se funcional, integrando os recursos tát
 
 A Bancada Rítmica representa uma aplicação prática de conhecimentos de programação, eletrônica, design e acessibilidade.
 
-Os resultados detalhados dos testes e os registros de demonstração serão incorporados à documentação.
+Os registros de demonstração estão disponíveis na seção de registros audiovisuais. Avaliações quantitativas do desempenho ainda não foram documentadas.
 
 ## Documentação
 
 - Site oficial do projeto — link a adicionar.
 - [Artigo tutorial — Construção da Bancada Rítmica](docs/artigo-tutorial.md)
-- Esquemático eletrônico — em elaboração.
-- Código-fonte — aguardando disponibilização.
-- Vídeo demonstrativo — link a adicionar.
+- [Diagrama funcional do circuito](hardware/diagrama-funcional.md)
+- [Código-fonte do Arduino](src/bancada_ritmica/bancada_ritmica.ino)
+- [Registros audiovisuais](videos/)
 
 ## Equipe
 
