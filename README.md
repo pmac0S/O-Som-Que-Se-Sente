@@ -271,7 +271,7 @@ Os resultados detalhados dos testes e os registros de demonstração serão inco
 ## Documentação
 
 - Site oficial do projeto — link a adicionar.
-- Artigo tutorial — em elaboração.
+- [Artigo tutorial — Construção da Bancada Rítmica](docs/artigo-tutorial.md)
 - Esquemático eletrônico — em elaboração.
 - Código-fonte — aguardando disponibilização.
 - Vídeo demonstrativo — link a adicionar.
