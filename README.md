@@ -126,6 +126,21 @@ O sistema eletrônico incorpora cinco motores vibratórios reaproveitados de con
 Uma fita LED foi incorporada ao projeto para complementar a experiência musical e contribuir com a composição visual do protótipo.
 
 Os registros fotográficos e os detalhes das etapas de montagem serão disponibilizados neste repositório.
+### Dimensões da estrutura
+
+A estrutura da Bancada Rítmica foi construída em MDF, com uma superfície superior inclinada e um suporte de braço revestido em EVA.
+
+| Característica | Dimensão |
+|---|---|
+| Largura | 50 cm |
+| Profundidade | 40 cm |
+| Altura frontal | 22 cm |
+| Altura traseira | 43 cm |
+| Tampa superior | 50 × 45 cm |
+| Inclinação aproximada | 27,7° |
+
+A diferença entre as alturas frontal e traseira resulta em uma superfície superior inclinada, que compõe a geometria da bancada.
+
 
 ## Tecnologias utilizadas
 
