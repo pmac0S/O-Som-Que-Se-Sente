@@ -226,6 +226,23 @@ A diferença entre as alturas frontal e traseira resulta em uma superfície supe
 </div>
 
 
+## Registros audiovisuais
+
+Os vídeos a seguir documentam diferentes etapas do desenvolvimento,
+da construção da estrutura física aos testes dos componentes eletrônicos
+e da superfície vibratória.
+
+| Etapa | Registro audiovisual |
+|---|---|
+| Preparação da estrutura | [Assistir ao vídeo](videos/video-2026-12-10-12-14-29.mp4) |
+| Pintura e acabamento | [Assistir ao vídeo](videos/video-2026-12-10-12-15-19.mp4) |
+| Protótipo da superfície vibratória | [Assistir ao vídeo](videos/video-2026-11-30-13-28-32.mp4) |
+| Montagem e testes eletrônicos | [Assistir ao vídeo](videos/video-2026-12-10-13-27-56.mp4) |
+| Circuito eletrônico | [Assistir ao vídeo](videos/video-2026-12-10-13-28-03.mp4) |
+| Teste da superfície tátil | [Assistir ao vídeo](videos/video-2026-12-10-13-28-33.mp4) |
+
+---
+
 
 ## Tecnologias utilizadas
 
