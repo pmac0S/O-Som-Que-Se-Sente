@@ -25,8 +25,6 @@ CESAR School — 2026.2
 
 ## Sumário
 
-## Sumário
-
 - [Sobre o projeto](#sobre-o-projeto)
 - [Problemática](#problemática)
 - [Objetivos](#objetivos)
