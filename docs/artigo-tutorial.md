@@ -94,7 +94,7 @@ O desenvolvimento do projeto envolve diferentes áreas de conhecimento:
 - Design de produto;
 - Acessibilidade.
 
-Entre as tecnologias utilizadas estão o Arduino Uno e a plataforma de modelagem Onshape.
+Entre as tecnologias utilizadas estão o Arduino Uno, responsável pelo controle eletrônico do protótipo, e a biblioteca Three.js, utilizada posteriormente na reconstrução tridimensional da bancada, com auxílio do ChatGPT.
 
 A relação completa das ferramentas utilizadas no corte e na montagem do MDF será complementada posteriormente.
 
@@ -339,7 +339,8 @@ A documentação do projeto busca preservar o processo de desenvolvimento e faci
 - [Documentação oficial do Arduino](https://docs.arduino.cc/)
 - [Arduino Uno R3](https://docs.arduino.cc/hardware/uno-rev3/)
 - [Arduino IDE](https://www.arduino.cc/en/software)
-- [Onshape](https://www.onshape.com/)
+- [Three.js](https://threejs.org/)
+- [ChatGPT](https://chatgpt.com/)
 - [Fritzing](https://fritzing.org/)
 - [CESAR School](https://www.cesar.school/)
 
