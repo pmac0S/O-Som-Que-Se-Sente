@@ -8,7 +8,7 @@
 | Serial MP3 Player | 1 | Reprodução de arquivos de áudio |
 | MSGEQ7 | 1 | Análise de sete bandas de frequência sonora |
 | Motores vibratórios de Xbox | 5 | Geração de estímulos táteis |
-| Ponte H HW-095 | Não registrada | Acionamento dos motores |
+| Ponte H HW-095 | 3 | Acionamento dos motores |
 | Fita LED | 1 | Iluminação do protótipo |
 | Cartão microSD | 1 | Armazenamento das músicas |
 | Protoboard | Não registrada | Montagem do circuito |

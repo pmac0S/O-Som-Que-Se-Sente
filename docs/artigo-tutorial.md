@@ -80,7 +80,7 @@ etapas de desenvolvimento do protótipo.
 |---|---|---|
 | Arduino Uno | 1 | Controle e processamento |
 | MSGEQ7 | 1 | Análise de frequências sonoras |
-| Ponte H HW-095 | Não registrada | Acionamento dos motores |
+| Ponte H HW-095 | 3 | Acionamento dos motores |
 | Motores vibratórios de Xbox | 5 | Estímulos táteis |
 | Fita LED | 1 | Estímulos visuais |
 | Protoboard | Não registrada | Montagem do circuito |
@@ -271,8 +271,11 @@ Os sinais de controle do Arduino comandam os
 drivers, permitindo variar a intensidade de
 acionamento dos motores.
 
-A quantidade exata de módulos e suas conexões
-físicas não foram registradas.
+O protótipo utiliza três módulos de ponte H HW-095
+para o acionamento dos cinco motores vibratórios.
+
+O mapeamento completo das conexões físicas não foi
+registrado nesta documentação.
 
 ### 8.3. Protoboard e jumpers
 

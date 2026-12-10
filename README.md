@@ -106,7 +106,7 @@ O Arduino Uno integra o sistema de controle eletrônico do protótipo.
 | Componente | Quantidade | Função |
 |---|---:|---|
 | Arduino Uno | 1 | Controle eletrônico |
-| Placa HW-095 (Ponte H) | A confirmar | Acionamento dos motores |
+| Placa HW-095 (Ponte H) | 3 | Acionamento dos motores |
 | Motores vibratórios de Xbox | 5 | Produção de vibrações |
 | Fita LED | A confirmar | Estímulos luminosos |
 | Protoboard | A confirmar | Montagem do circuito |
@@ -288,7 +288,7 @@ externa e interna.
 
 ## Circuito eletrônico
 
-O sistema eletrônico utiliza o Arduino Uno, a placa HW-095, motores vibratórios, iluminação LED e componentes de reprodução de áudio.
+O sistema eletrônico utiliza o Arduino Uno, três módulos de ponte H HW-095, motores vibratórios, iluminação LED e componentes de reprodução de áudio.
 
 O circuito eletrônico está documentado por meio de um
 diagrama funcional, elaborado com base no código-fonte

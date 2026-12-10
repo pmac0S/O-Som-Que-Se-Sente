@@ -48,8 +48,12 @@ intensidade nos grupos de graves e agudos.
 O diagrama representa a lógica funcional do sistema,
 não as conexões elétricas exatas.
 
-A quantidade de drivers de potência e a identificação
-exata do módulo de áudio não foram confirmadas.
+O protótipo utiliza três módulos de ponte H HW-095
+para o acionamento dos cinco motores vibratórios.
+
+A identificação exata do módulo Serial MP3 Player
+e o mapeamento completo das conexões elétricas
+não foram confirmados.
 
 A iluminação LED não está representada no fluxo de
 controle, pois o firmware disponibilizado não contém
