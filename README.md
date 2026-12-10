@@ -49,6 +49,18 @@ O projeto consiste na construção de uma Bancada Rítmica, um dispositivo multi
 
 A bancada utiliza motores vibratórios, iluminação LED e componentes eletrônicos controlados por um Arduino Uno, integrando conceitos de tecnologia, acessibilidade, design, programação e eletrônica.
 
+### Protótipo final
+
+<div align="center">
+
+<img src="images/photo-2026-12-10-15-15-14-2.jpg" width="45%" alt="Vista frontal da Bancada Rítmica">
+<img src="images/photo-2026-12-10-15-15-14-3.jpg" width="45%" alt="Vista lateral da Bancada Rítmica">
+
+<p><em>Versão final da Bancada Rítmica — dezembro de 2026.</em></p>
+
+</div>
+
+
 ## Problemática
 
 A música é tradicionalmente associada à percepção auditiva. Entretanto, essa abordagem pode limitar a experiência musical de pessoas surdas ou com deficiência auditiva.
@@ -140,6 +152,79 @@ A estrutura da Bancada Rítmica foi construída em MDF, com uma superfície supe
 | Inclinação aproximada | 27,7° |
 
 A diferença entre as alturas frontal e traseira resulta em uma superfície superior inclinada, que compõe a geometria da bancada.
+
+### Galeria de desenvolvimento
+
+#### 1. Primeiros protótipos
+
+<div align="center">
+
+<img src="images/photo-2026-10-19-12-58-13.jpg" width="30%">
+<img src="images/photo-2026-10-21-14-33-04-2.jpg" width="30%">
+<img src="images/photo-2026-10-21-14-33-04-3.jpg" width="30%">
+
+<p><em>Registros iniciais de experimentação e prototipagem.</em></p>
+
+</div>
+
+#### 2. Modelagem digital
+
+<div align="center">
+
+<img src="images/photo-2026-11-30-15-37-14-2.jpg" width="30%">
+<img src="images/photo-2026-11-30-15-37-14.jpg" width="30%">
+<img src="images/photo-2026-11-30-16-04-01.jpg" width="30%">
+
+<p><em>Representações digitais da estrutura da bancada.</em></p>
+
+</div>
+
+#### 3. Construção da estrutura
+
+<div align="center">
+
+<img src="images/photo-2026-12-01-11-05-59.jpg" width="30%">
+<img src="images/photo-2026-12-10-14-59-27-3.jpg" width="30%">
+<img src="images/photo-2026-12-10-14-59-27.jpg" width="30%">
+
+<p><em>Construção e montagem da estrutura física em MDF.</em></p>
+
+</div>
+
+#### 4. Montagem eletrônica
+
+<div align="center">
+
+<img src="images/photo-2026-12-10-13-23-09.jpg" width="30%">
+<img src="images/photo-2026-12-10-13-27-50-2.jpg" width="30%">
+<img src="images/photo-2026-12-10-13-27-50.jpg" width="30%">
+
+<p><em>Montagem, integração e experimentação dos componentes eletrônicos.</em></p>
+
+</div>
+
+#### 5. Montagem do suporte de braço
+
+<div align="center">
+
+<img src="images/photo-2026-12-10-13-58-01.jpg" width="45%">
+<img src="images/photo-2026-12-10-14-59-27-2.jpg" width="45%">
+
+<p><em>Desenvolvimento da superfície de interação tátil.</em></p>
+
+</div>
+
+#### 6. Interior da bancada
+
+<div align="center">
+
+<img src="images/photo-2026-12-10-15-32-27.jpg" width="45%">
+<img src="images/photo-2026-12-10-15-32-28.jpg" width="45%">
+
+<p><em>Organização interna da estrutura e dos componentes eletrônicos.</em></p>
+
+</div>
+
 
 
 ## Tecnologias utilizadas
