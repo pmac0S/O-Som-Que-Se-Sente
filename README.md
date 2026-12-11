@@ -248,13 +248,12 @@ e da superfície vibratória.
 
 ## 💻 Código-fonte e firmware
 
-O firmware da Bancada Rítmica foi desenvolvido em C/C++
+O firmware da Bancada Rítmica foi desenvolvido em C++
 para a plataforma Arduino, utilizando processamento de
-frequências sonoras e modulação por largura de pulso (PWM).
+frequências sonoras e modulação por largura de pulso (PWM), utilizando as seguintes bibliotecas: 
 
-O sistema utiliza o MSGEQ7 para analisar sete bandas de
-frequência sonora, convertendo graves, médios e agudos
-em diferentes intensidades de vibração.
+<SoftwareSerial.h>
+<DFRobotDFPlayerMini.h>
 
 - [Código-fonte original do Arduino](src/bancada_ritmica/bancada_ritmica.ino)
 - [Documentação técnica do firmware](src/README.md)
